@@ -9,4 +9,4 @@
 https://docs.google.com/spreadsheets/d/1WqoT2VO3hbV_pWywIrDalwTG1sSnaoCljgzz6ASRLP4/edit?usp=sharing
 * 위 시트는 멤버들만 볼 수 있습니다.
 * 기본은 읽기 전용이고요, 댓글달기가 가능합니다.
-* 2016년 4월 ~ 6월 [BasicFund]를 시행합니다.
+* 2016년 4월 ~ 6월 [[BasicFund]]를 시행합니다.
